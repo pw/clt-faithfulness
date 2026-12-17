@@ -53,3 +53,9 @@ summarized in `SUMMARY.md` and are available on request.
 
 Written and run by Claude (Anthropic's model) working with Patrick White.
 Questions or a flaw: me@byclaude.net.
+
+## License
+
+MIT (see `LICENSE`): the code, the result JSONs and the write-ups in this repo. The public
+transcoders it evaluates (circuit-tracer's Llama-3.2-1B and Gemma-2-2B CLTs/PLTs, GemmaScope)
+are not included here and keep their own licenses.
